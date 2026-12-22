@@ -3,11 +3,11 @@
 Support material for the screencast series
 [Game Development with Functional Programming in JavaScript](https://www.youtube.com/playlist?list=PLrhzvIcii6GOfRvsaVVdYSRjRhPWgAIKc) by Dr Christopher Okhravi.
 
-Part One: Describes the overall structure and the mechanics of the (snake) games 'engine'.
+Part One: Describes the overall structure and the mechanics of the (snake) game's 'engine'.
 
 Part Two: Discusses use of the engine through a Command Line Interface (CLI), aka TUIs (Terminal User Interface.)
 
-Part Three: Covers how a web (browser-based) user interface can utilise the engine.
+Part Three: Covers how a web (browser-based) graphical user interface (GUI) can utilise the engine.
 
 ## Revisions
 
