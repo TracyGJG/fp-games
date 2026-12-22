@@ -29,7 +29,7 @@ const append =
   (...es) => [...a, ...es];
 ```
 
-I was also able to simplify the `mod` function, able to correclty calculate the modulus when given a negative value.
+I was also able to simplify the `mod` function, able to correctly calculate the modulus when given a negative value. N.B. My version is not entirely equivalent but serves the purpose of the games.
 
 ```js
 const mod = (x) => (y) => ((y % x) + x) % x;
@@ -39,6 +39,27 @@ Instead of the above, the following function can be used.
 
 ```js
 const mod = (x) => (y) => (y + x) % x;
+```
+
+For example
+
+```js
+{
+  // Idiomatic JS
+  console.log(-4 % 10); // -4
+}
+
+{
+  // The original formula
+  const mod = (x) => (y) => ((y % x) + x) % x;
+  console.log(mod(10)(-4)); // 6
+}
+
+{
+  // My 'simplified' formula
+  const mod = (x) => (y) => (y + x) % x;
+  console.log(mod(10)(-4)); // 6
+}
 ```
 
 ### Tetris Game
